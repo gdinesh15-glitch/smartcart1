@@ -1,0 +1,6 @@
+{
+  "name": "SmartCart",
+  "description": "A smart, responsive e-commerce product comparison platform featuring deep search, smart price tracking, ratings and discounts comparison, price drop history charts, and an AI recommendation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
